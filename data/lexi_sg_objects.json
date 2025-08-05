@@ -1,0 +1,4418 @@
+{
+ "r0_o15": {
+  "uid": "r0_o15",
+  "uid_int": 1,
+  "room": 0,
+  "obj_id": 15,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 1.98
+  },
+  "n_points": 22259,
+  "centroid": [
+   2.245,
+   2.249,
+   1.562
+  ],
+  "bbox_min": [
+   2.139,
+   2.129,
+   0.083
+  ],
+  "bbox_max": [
+   2.392,
+   2.427,
+   2.923
+  ],
+  "extent": [
+   0.253,
+   0.298,
+   2.841
+  ],
+  "observation_frames": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "n_observations": 6,
+  "merged_tracker_ids": []
+ },
+ "r0_o16": {
+  "uid": "r0_o16",
+  "uid_int": 2,
+  "room": 0,
+  "obj_id": 16,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 1.99
+  },
+  "n_points": 18850,
+  "centroid": [
+   0.672,
+   2.49,
+   1.588
+  ],
+  "bbox_min": [
+   0.506,
+   2.098,
+   0.104
+  ],
+  "bbox_max": [
+   0.801,
+   3.605,
+   3.386
+  ],
+  "extent": [
+   0.295,
+   1.507,
+   3.282
+  ],
+  "observation_frames": [
+   0,
+   2,
+   4,
+   6,
+   8
+  ],
+  "n_observations": 5,
+  "merged_tracker_ids": []
+ },
+ "r0_o34": {
+  "uid": "r0_o34",
+  "uid_int": 3,
+  "room": 0,
+  "obj_id": 34,
+  "class_name": "door",
+  "class_votes": {
+   "door": 1.0
+  },
+  "n_points": 20517,
+  "centroid": [
+   -1.238,
+   1.811,
+   1.735
+  ],
+  "bbox_min": [
+   -1.522,
+   1.523,
+   0.635
+  ],
+  "bbox_max": [
+   -0.99,
+   2.023,
+   2.879
+  ],
+  "extent": [
+   0.532,
+   0.5,
+   2.244
+  ],
+  "observation_frames": [
+   0,
+   2
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r0_o36": {
+  "uid": "r0_o36",
+  "uid_int": 4,
+  "room": 0,
+  "obj_id": 36,
+  "class_name": "beam",
+  "class_votes": {
+   "beam": 1.99,
+   "balustrade": 1.95
+  },
+  "n_points": 15017,
+  "centroid": [
+   1.545,
+   2.131,
+   2.942
+  ],
+  "bbox_min": [
+   0.535,
+   2.013,
+   2.818
+  ],
+  "bbox_max": [
+   2.571,
+   2.285,
+   3.132
+  ],
+  "extent": [
+   2.036,
+   0.272,
+   0.314
+  ],
+  "observation_frames": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r0_o2": {
+  "uid": "r0_o2",
+  "uid_int": 5,
+  "room": 0,
+  "obj_id": 2,
+  "class_name": "other item",
+  "class_votes": {
+   "other item": 3.91,
+   "blanket": 1.96,
+   "snow": 0.97
+  },
+  "n_points": 2826,
+  "centroid": [
+   4.223,
+   3.0,
+   0.2
+  ],
+  "bbox_min": [
+   3.952,
+   2.813,
+   0.016
+  ],
+  "bbox_max": [
+   4.593,
+   3.354,
+   0.389
+  ],
+  "extent": [
+   0.641,
+   0.541,
+   0.374
+  ],
+  "observation_frames": [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r0_o4": {
+  "uid": "r0_o4",
+  "uid_int": 6,
+  "room": 0,
+  "obj_id": 4,
+  "class_name": "desert",
+  "class_votes": {
+   "desert": 0.99,
+   "beach": 0.99,
+   "balustrade": 0.98,
+   "other item": 0.98,
+   "log cabin": 0.98
+  },
+  "n_points": 156971,
+  "centroid": [
+   3.841,
+   1.396,
+   0.026
+  ],
+  "bbox_min": [
+   -0.363,
+   -0.8,
+   -0.049
+  ],
+  "bbox_max": [
+   7.574,
+   3.197,
+   0.112
+  ],
+  "extent": [
+   7.937,
+   3.996,
+   0.161
+  ],
+  "observation_frames": [
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r0_o0": {
+  "uid": "r0_o0",
+  "uid_int": 7,
+  "room": 0,
+  "obj_id": 0,
+  "class_name": "snow",
+  "class_votes": {
+   "snow": 0.98,
+   "door": 0.98,
+   "log cabin": 0.98,
+   "balustrade": 0.98
+  },
+  "n_points": 10654,
+  "centroid": [
+   2.464,
+   3.917,
+   1.602
+  ],
+  "bbox_min": [
+   1.975,
+   3.843,
+   0.472
+  ],
+  "bbox_max": [
+   2.769,
+   3.963,
+   2.781
+  ],
+  "extent": [
+   0.794,
+   0.12,
+   2.309
+  ],
+  "observation_frames": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r0_o10": {
+  "uid": "r0_o10",
+  "uid_int": 8,
+  "room": 0,
+  "obj_id": 10,
+  "class_name": "log cabin",
+  "class_votes": {
+   "log cabin": 1.0,
+   "hay": 0.98
+  },
+  "n_points": 2790,
+  "centroid": [
+   4.833,
+   0.474,
+   0.321
+  ],
+  "bbox_min": [
+   4.741,
+   0.31,
+   0.112
+  ],
+  "bbox_max": [
+   5.028,
+   0.669,
+   0.48
+  ],
+  "extent": [
+   0.288,
+   0.359,
+   0.368
+  ],
+  "observation_frames": [
+   10,
+   12,
+   14,
+   16
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r0_o11": {
+  "uid": "r0_o11",
+  "uid_int": 9,
+  "room": 0,
+  "obj_id": 11,
+  "class_name": "hut",
+  "class_votes": {
+   "hut": 1.0
+  },
+  "n_points": 3513,
+  "centroid": [
+   4.717,
+   3.095,
+   3.515
+  ],
+  "bbox_min": [
+   3.397,
+   2.196,
+   2.252
+  ],
+  "bbox_max": [
+   5.607,
+   4.192,
+   4.527
+  ],
+  "extent": [
+   2.21,
+   1.996,
+   2.275
+  ],
+  "observation_frames": [
+   12,
+   14,
+   16,
+   18
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r0_o28": {
+  "uid": "r0_o28",
+  "uid_int": 10,
+  "room": 0,
+  "obj_id": 28,
+  "class_name": "stair",
+  "class_votes": {
+   "stair": 0.98,
+   "balustrade": 0.97
+  },
+  "n_points": 1568,
+  "centroid": [
+   2.718,
+   3.372,
+   0.175
+  ],
+  "bbox_min": [
+   2.247,
+   3.214,
+   0.038
+  ],
+  "bbox_max": [
+   3.056,
+   3.622,
+   0.38
+  ],
+  "extent": [
+   0.809,
+   0.408,
+   0.342
+  ],
+  "observation_frames": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r0_o1": {
+  "uid": "r0_o1",
+  "uid_int": 11,
+  "room": 0,
+  "obj_id": 1,
+  "class_name": "other item",
+  "class_votes": {
+   "other item": 3.82,
+   "blanket": 1.95,
+   "balustrade": 0.88
+  },
+  "n_points": 489,
+  "centroid": [
+   5.037,
+   2.971,
+   0.088
+  ],
+  "bbox_min": [
+   4.902,
+   2.817,
+   -0.0
+  ],
+  "bbox_max": [
+   5.184,
+   3.134,
+   0.147
+  ],
+  "extent": [
+   0.282,
+   0.317,
+   0.147
+  ],
+  "observation_frames": [
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r1_o1": {
+  "uid": "r1_o1",
+  "uid_int": 12,
+  "room": 1,
+  "obj_id": 1,
+  "class_name": "fence",
+  "class_votes": {
+   "fence": 3.91,
+   "other item": 0.97,
+   "balustrade": 0.97
+  },
+  "n_points": 53,
+  "centroid": [
+   -3.005,
+   6.496,
+   0.811
+  ],
+  "bbox_min": [
+   -3.341,
+   4.829,
+   0.458
+  ],
+  "bbox_max": [
+   -2.354,
+   7.556,
+   1.024
+  ],
+  "extent": [
+   0.988,
+   2.727,
+   0.566
+  ],
+  "observation_frames": [
+   350,
+   370,
+   388,
+   408,
+   410,
+   412,
+   414
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r1_o2": {
+  "uid": "r1_o2",
+  "uid_int": 13,
+  "room": 1,
+  "obj_id": 2,
+  "class_name": "wood",
+  "class_votes": {
+   "wood": 1.96,
+   "siding": 1.93,
+   "hut": 1.87,
+   "plank": 0.98
+  },
+  "n_points": 592153,
+  "centroid": [
+   -0.426,
+   7.911,
+   1.915
+  ],
+  "bbox_min": [
+   -2.843,
+   4.749,
+   -0.072
+  ],
+  "bbox_max": [
+   1.657,
+   10.237,
+   4.174
+  ],
+  "extent": [
+   4.5,
+   5.488,
+   4.246
+  ],
+  "observation_frames": [
+   350,
+   370,
+   388,
+   408,
+   410,
+   412,
+   414,
+   416,
+   418
+  ],
+  "n_observations": 9,
+  "merged_tracker_ids": []
+ },
+ "r1_o9": {
+  "uid": "r1_o9",
+  "uid_int": 14,
+  "room": 1,
+  "obj_id": 9,
+  "class_name": "vegetation",
+  "class_votes": {
+   "vegetation": 1.0
+  },
+  "n_points": 255,
+  "centroid": [
+   -0.917,
+   15.533,
+   -0.098
+  ],
+  "bbox_min": [
+   -1.127,
+   15.355,
+   -0.167
+  ],
+  "bbox_max": [
+   -0.798,
+   15.695,
+   -0.015
+  ],
+  "extent": [
+   0.329,
+   0.34,
+   0.152
+  ],
+  "observation_frames": [
+   274,
+   294,
+   312
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ },
+ "r1_o11": {
+  "uid": "r1_o11",
+  "uid_int": 15,
+  "room": 1,
+  "obj_id": 11,
+  "class_name": "other item",
+  "class_votes": {
+   "other item": 2.89,
+   "tree": 1.72,
+   "beach": 0.87
+  },
+  "n_points": 1017,
+  "centroid": [
+   12.253,
+   3.557,
+   0.107
+  ],
+  "bbox_min": [
+   7.188,
+   1.365,
+   0.004
+  ],
+  "bbox_max": [
+   15.053,
+   4.818,
+   0.236
+  ],
+  "extent": [
+   7.865,
+   3.452,
+   0.231
+  ],
+  "observation_frames": [
+   10,
+   46,
+   122,
+   142,
+   160,
+   198,
+   218
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r1_o14": {
+  "uid": "r1_o14",
+  "uid_int": 16,
+  "room": 1,
+  "obj_id": 14,
+  "class_name": "wagon",
+  "class_votes": {
+   "wagon": 1.0
+  },
+  "n_points": 954,
+  "centroid": [
+   11.465,
+   -0.701,
+   0.541
+  ],
+  "bbox_min": [
+   11.323,
+   -0.823,
+   0.212
+  ],
+  "bbox_max": [
+   11.625,
+   -0.609,
+   0.812
+  ],
+  "extent": [
+   0.302,
+   0.214,
+   0.601
+  ],
+  "observation_frames": [
+   28
+  ],
+  "n_observations": 1,
+  "merged_tracker_ids": []
+ },
+ "r1_o15": {
+  "uid": "r1_o15",
+  "uid_int": 17,
+  "room": 1,
+  "obj_id": 15,
+  "class_name": "boardwalk",
+  "class_votes": {
+   "boardwalk": 1.0
+  },
+  "n_points": 4641,
+  "centroid": [
+   -0.061,
+   12.852,
+   0.255
+  ],
+  "bbox_min": [
+   -0.406,
+   12.257,
+   0.194
+  ],
+  "bbox_max": [
+   0.264,
+   13.348,
+   0.299
+  ],
+  "extent": [
+   0.67,
+   1.091,
+   0.105
+  ],
+  "observation_frames": [
+   294
+  ],
+  "n_observations": 1,
+  "merged_tracker_ids": []
+ },
+ "r1_o18": {
+  "uid": "r1_o18",
+  "uid_int": 18,
+  "room": 1,
+  "obj_id": 18,
+  "class_name": "tree",
+  "class_votes": {
+   "tree": 1.96
+  },
+  "n_points": 2883,
+  "centroid": [
+   15.19,
+   1.581,
+   0.528
+  ],
+  "bbox_min": [
+   15.094,
+   1.094,
+   -0.083
+  ],
+  "bbox_max": [
+   15.302,
+   1.824,
+   1.491
+  ],
+  "extent": [
+   0.208,
+   0.73,
+   1.574
+  ],
+  "observation_frames": [
+   28,
+   46,
+   122
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ },
+ "r1_o19": {
+  "uid": "r1_o19",
+  "uid_int": 19,
+  "room": 1,
+  "obj_id": 19,
+  "class_name": "siding",
+  "class_votes": {
+   "siding": 2.65,
+   "dirt field": 1.97,
+   "snow": 1.68,
+   "sand": 0.98,
+   "log cabin": 0.57
+  },
+  "n_points": 247855,
+  "centroid": [
+   8.571,
+   3.229,
+   0.394
+  ],
+  "bbox_min": [
+   0.659,
+   -0.969,
+   -0.272
+  ],
+  "bbox_max": [
+   15.864,
+   6.132,
+   3.669
+  ],
+  "extent": [
+   15.205,
+   7.101,
+   3.941
+  ],
+  "observation_frames": [
+   4,
+   6,
+   8,
+   10,
+   28,
+   46,
+   66,
+   84,
+   104,
+   122,
+   142
+  ],
+  "n_observations": 11,
+  "merged_tracker_ids": []
+ },
+ "r1_o23": {
+  "uid": "r1_o23",
+  "uid_int": 20,
+  "room": 1,
+  "obj_id": 23,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 2.61,
+   "cross": 1.0
+  },
+  "n_points": 51370,
+  "centroid": [
+   4.332,
+   13.358,
+   1.664
+  ],
+  "bbox_min": [
+   -0.224,
+   11.791,
+   0.197
+  ],
+  "bbox_max": [
+   10.861,
+   14.232,
+   3.237
+  ],
+  "extent": [
+   11.085,
+   2.441,
+   3.04
+  ],
+  "observation_frames": [
+   236,
+   256,
+   274,
+   294
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r1_o25": {
+  "uid": "r1_o25",
+  "uid_int": 21,
+  "room": 1,
+  "obj_id": 25,
+  "class_name": "boardwalk",
+  "class_votes": {
+   "boardwalk": 1.99,
+   "hut": 0.98
+  },
+  "n_points": 42655,
+  "centroid": [
+   10.268,
+   8.575,
+   0.237
+  ],
+  "bbox_min": [
+   8.935,
+   5.832,
+   0.154
+  ],
+  "bbox_max": [
+   11.429,
+   11.562,
+   0.351
+  ],
+  "extent": [
+   2.494,
+   5.73,
+   0.197
+  ],
+  "observation_frames": [
+   160,
+   180,
+   218
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ },
+ "r1_o31": {
+  "uid": "r1_o31",
+  "uid_int": 22,
+  "room": 1,
+  "obj_id": 31,
+  "class_name": "door",
+  "class_votes": {
+   "door": 1.0,
+   "log cabin": 0.96,
+   "window": 0.9
+  },
+  "n_points": 48987,
+  "centroid": [
+   6.033,
+   4.961,
+   1.956
+  ],
+  "bbox_min": [
+   3.694,
+   4.603,
+   0.494
+  ],
+  "bbox_max": [
+   8.896,
+   6.822,
+   3.56
+  ],
+  "extent": [
+   5.201,
+   2.219,
+   3.066
+  ],
+  "observation_frames": [
+   66,
+   84,
+   104,
+   160
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r1_o32": {
+  "uid": "r1_o32",
+  "uid_int": 23,
+  "room": 1,
+  "obj_id": 32,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 2.99,
+   "sea": 1.0
+  },
+  "n_points": 29175,
+  "centroid": [
+   11.046,
+   10.285,
+   1.647
+  ],
+  "bbox_min": [
+   10.851,
+   7.262,
+   0.213
+  ],
+  "bbox_max": [
+   11.352,
+   11.444,
+   3.167
+  ],
+  "extent": [
+   0.501,
+   4.183,
+   2.953
+  ],
+  "observation_frames": [
+   160,
+   180,
+   218,
+   236
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r1_o35": {
+  "uid": "r1_o35",
+  "uid_int": 24,
+  "room": 1,
+  "obj_id": 35,
+  "class_name": "sea",
+  "class_votes": {
+   "sea": 1.98,
+   "deck": 1.97,
+   "desert": 0.99
+  },
+  "n_points": 249127,
+  "centroid": [
+   -2.093,
+   8.344,
+   -0.012
+  ],
+  "bbox_min": [
+   -6.006,
+   5.035,
+   -0.185
+  ],
+  "bbox_max": [
+   1.547,
+   11.865,
+   0.261
+  ],
+  "extent": [
+   7.553,
+   6.829,
+   0.446
+  ],
+  "observation_frames": [
+   350,
+   370,
+   388,
+   408,
+   410,
+   412,
+   414,
+   416,
+   418
+  ],
+  "n_observations": 9,
+  "merged_tracker_ids": []
+ },
+ "r1_o36": {
+  "uid": "r1_o36",
+  "uid_int": 25,
+  "room": 1,
+  "obj_id": 36,
+  "class_name": "boulder",
+  "class_votes": {
+   "boulder": 1.91,
+   "blanket": 0.97
+  },
+  "n_points": 2076,
+  "centroid": [
+   15.786,
+   0.232,
+   0.639
+  ],
+  "bbox_min": [
+   15.664,
+   0.086,
+   -0.015
+  ],
+  "bbox_max": [
+   15.919,
+   0.396,
+   1.301
+  ],
+  "extent": [
+   0.255,
+   0.31,
+   1.316
+  ],
+  "observation_frames": [
+   28,
+   46,
+   122
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ },
+ "r1_o42": {
+  "uid": "r1_o42",
+  "uid_int": 26,
+  "room": 1,
+  "obj_id": 42,
+  "class_name": "cart",
+  "class_votes": {
+   "cart": 1.0
+  },
+  "n_points": 3508,
+  "centroid": [
+   10.926,
+   -0.52,
+   0.005
+  ],
+  "bbox_min": [
+   10.662,
+   -1.019,
+   -0.073
+  ],
+  "bbox_max": [
+   11.275,
+   -0.198,
+   0.054
+  ],
+  "extent": [
+   0.612,
+   0.822,
+   0.127
+  ],
+  "observation_frames": [
+   28
+  ],
+  "n_observations": 1,
+  "merged_tracker_ids": []
+ },
+ "r1_o44": {
+  "uid": "r1_o44",
+  "uid_int": 27,
+  "room": 1,
+  "obj_id": 44,
+  "class_name": "other item",
+  "class_votes": {
+   "other item": 1.0
+  },
+  "n_points": 2173,
+  "centroid": [
+   10.287,
+   12.375,
+   2.665
+  ],
+  "bbox_min": [
+   10.004,
+   12.123,
+   2.457
+  ],
+  "bbox_max": [
+   10.552,
+   12.617,
+   2.91
+  ],
+  "extent": [
+   0.547,
+   0.493,
+   0.453
+  ],
+  "observation_frames": [
+   180,
+   236
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r1_o46": {
+  "uid": "r1_o46",
+  "uid_int": 28,
+  "room": 1,
+  "obj_id": 46,
+  "class_name": "boardwalk",
+  "class_votes": {
+   "boardwalk": 2.86
+  },
+  "n_points": 31602,
+  "centroid": [
+   3.66,
+   13.285,
+   0.207
+  ],
+  "bbox_min": [
+   -0.406,
+   12.254,
+   0.085
+  ],
+  "bbox_max": [
+   7.647,
+   14.373,
+   0.299
+  ],
+  "extent": [
+   8.053,
+   2.119,
+   0.214
+  ],
+  "observation_frames": [
+   256,
+   274,
+   294
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ },
+ "r1_o48": {
+  "uid": "r1_o48",
+  "uid_int": 29,
+  "room": 1,
+  "obj_id": 48,
+  "class_name": "balustrade",
+  "class_votes": {
+   "balustrade": 1.0
+  },
+  "n_points": 3354,
+  "centroid": [
+   3.267,
+   4.497,
+   1.049
+  ],
+  "bbox_min": [
+   3.144,
+   4.242,
+   0.376
+  ],
+  "bbox_max": [
+   3.434,
+   4.65,
+   1.696
+  ],
+  "extent": [
+   0.29,
+   0.408,
+   1.32
+  ],
+  "observation_frames": [
+   84
+  ],
+  "n_observations": 1,
+  "merged_tracker_ids": []
+ },
+ "r1_o49": {
+  "uid": "r1_o49",
+  "uid_int": 30,
+  "room": 1,
+  "obj_id": 49,
+  "class_name": "canopy",
+  "class_votes": {
+   "canopy": 1.0
+  },
+  "n_points": 9027,
+  "centroid": [
+   8.287,
+   12.827,
+   3.458
+  ],
+  "bbox_min": [
+   6.505,
+   11.795,
+   3.301
+  ],
+  "bbox_max": [
+   9.977,
+   13.996,
+   3.621
+  ],
+  "extent": [
+   3.472,
+   2.201,
+   0.32
+  ],
+  "observation_frames": [
+   236,
+   256
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r1_o51": {
+  "uid": "r1_o51",
+  "uid_int": 31,
+  "room": 1,
+  "obj_id": 51,
+  "class_name": "beam",
+  "class_votes": {
+   "beam": 1.0,
+   "balustrade": 0.97,
+   "other item": 0.94
+  },
+  "n_points": 3908,
+  "centroid": [
+   12.232,
+   7.366,
+   0.583
+  ],
+  "bbox_min": [
+   12.104,
+   7.03,
+   0.025
+  ],
+  "bbox_max": [
+   12.752,
+   7.941,
+   0.958
+  ],
+  "extent": [
+   0.648,
+   0.91,
+   0.933
+  ],
+  "observation_frames": [
+   160,
+   198,
+   218
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ },
+ "r1_o53": {
+  "uid": "r1_o53",
+  "uid_int": 32,
+  "room": 1,
+  "obj_id": 53,
+  "class_name": "other item",
+  "class_votes": {
+   "other item": 2.94,
+   "snow": 0.97
+  },
+  "n_points": 14,
+  "centroid": [
+   5.64,
+   3.992,
+   0.248
+  ],
+  "bbox_min": [
+   5.627,
+   3.985,
+   0.228
+  ],
+  "bbox_max": [
+   5.655,
+   4.004,
+   0.269
+  ],
+  "extent": [
+   0.028,
+   0.019,
+   0.042
+  ],
+  "observation_frames": [
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "n_observations": 5,
+  "merged_tracker_ids": []
+ },
+ "r1_o59": {
+  "uid": "r1_o59",
+  "uid_int": 33,
+  "room": 1,
+  "obj_id": 59,
+  "class_name": "other item",
+  "class_votes": {
+   "other item": 0.97,
+   "beach": 0.91
+  },
+  "n_points": 8332,
+  "centroid": [
+   11.934,
+   11.02,
+   0.208
+  ],
+  "bbox_min": [
+   11.514,
+   10.927,
+   -0.293
+  ],
+  "bbox_max": [
+   12.409,
+   11.175,
+   0.686
+  ],
+  "extent": [
+   0.895,
+   0.248,
+   0.979
+  ],
+  "observation_frames": [
+   160,
+   180,
+   218
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ },
+ "r1_o64": {
+  "uid": "r1_o64",
+  "uid_int": 34,
+  "room": 1,
+  "obj_id": 64,
+  "class_name": "boulder",
+  "class_votes": {
+   "boulder": 1.98
+  },
+  "n_points": 5587,
+  "centroid": [
+   13.455,
+   1.276,
+   0.221
+  ],
+  "bbox_min": [
+   13.164,
+   0.885,
+   -0.112
+  ],
+  "bbox_max": [
+   14.223,
+   2.267,
+   0.44
+  ],
+  "extent": [
+   1.059,
+   1.382,
+   0.552
+  ],
+  "observation_frames": [
+   28,
+   46,
+   122
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ },
+ "r1_o69": {
+  "uid": "r1_o69",
+  "uid_int": 35,
+  "room": 1,
+  "obj_id": 69,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 1.98
+  },
+  "n_points": 26119,
+  "centroid": [
+   3.909,
+   2.927,
+   1.519
+  ],
+  "bbox_min": [
+   3.788,
+   2.811,
+   0.024
+  ],
+  "bbox_max": [
+   4.094,
+   3.089,
+   2.91
+  ],
+  "extent": [
+   0.306,
+   0.278,
+   2.886
+  ],
+  "observation_frames": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "n_observations": 6,
+  "merged_tracker_ids": []
+ },
+ "r1_o70": {
+  "uid": "r1_o70",
+  "uid_int": 36,
+  "room": 1,
+  "obj_id": 70,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 1.99
+  },
+  "n_points": 19429,
+  "centroid": [
+   2.305,
+   3.102,
+   1.547
+  ],
+  "bbox_min": [
+   2.112,
+   2.718,
+   0.019
+  ],
+  "bbox_max": [
+   2.444,
+   4.337,
+   3.278
+  ],
+  "extent": [
+   0.333,
+   1.618,
+   3.259
+  ],
+  "observation_frames": [
+   0,
+   2,
+   4,
+   6,
+   8
+  ],
+  "n_observations": 5,
+  "merged_tracker_ids": []
+ },
+ "r1_o83": {
+  "uid": "r1_o83",
+  "uid_int": 37,
+  "room": 1,
+  "obj_id": 83,
+  "class_name": "sea",
+  "class_votes": {
+   "sea": 1.0
+  },
+  "n_points": 4717,
+  "centroid": [
+   7.644,
+   14.81,
+   0.208
+  ],
+  "bbox_min": [
+   -1.263,
+   11.708,
+   -0.206
+  ],
+  "bbox_max": [
+   8.082,
+   14.915,
+   0.362
+  ],
+  "extent": [
+   9.346,
+   3.207,
+   0.568
+  ],
+  "observation_frames": [
+   256,
+   294
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r1_o110": {
+  "uid": "r1_o110",
+  "uid_int": 38,
+  "room": 1,
+  "obj_id": 110,
+  "class_name": "balustrade",
+  "class_votes": {
+   "balustrade": 1.0
+  },
+  "n_points": 479,
+  "centroid": [
+   3.367,
+   4.338,
+   0.902
+  ],
+  "bbox_min": [
+   3.219,
+   4.242,
+   0.641
+  ],
+  "bbox_max": [
+   3.46,
+   4.448,
+   1.359
+  ],
+  "extent": [
+   0.241,
+   0.205,
+   0.718
+  ],
+  "observation_frames": [
+   84
+  ],
+  "n_observations": 1,
+  "merged_tracker_ids": []
+ },
+ "r1_o111": {
+  "uid": "r1_o111",
+  "uid_int": 39,
+  "room": 1,
+  "obj_id": 111,
+  "class_name": "door",
+  "class_votes": {
+   "door": 1.0
+  },
+  "n_points": 23206,
+  "centroid": [
+   0.338,
+   2.371,
+   1.766
+  ],
+  "bbox_min": [
+   0.072,
+   2.024,
+   0.587
+  ],
+  "bbox_max": [
+   0.578,
+   2.636,
+   2.957
+  ],
+  "extent": [
+   0.506,
+   0.613,
+   2.37
+  ],
+  "observation_frames": [
+   0,
+   2
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r1_o112": {
+  "uid": "r1_o112",
+  "uid_int": 40,
+  "room": 1,
+  "obj_id": 112,
+  "class_name": "cross",
+  "class_votes": {
+   "cross": 1.0
+  },
+  "n_points": 564,
+  "centroid": [
+   -0.113,
+   13.106,
+   3.003
+  ],
+  "bbox_min": [
+   -0.22,
+   13.011,
+   2.764
+  ],
+  "bbox_max": [
+   -0.013,
+   13.204,
+   3.148
+  ],
+  "extent": [
+   0.207,
+   0.193,
+   0.384
+  ],
+  "observation_frames": [
+   294
+  ],
+  "n_observations": 1,
+  "merged_tracker_ids": []
+ },
+ "r1_o115": {
+  "uid": "r1_o115",
+  "uid_int": 41,
+  "room": 1,
+  "obj_id": 115,
+  "class_name": "other item",
+  "class_votes": {
+   "other item": 1.0
+  },
+  "n_points": 118,
+  "centroid": [
+   4.803,
+   4.71,
+   1.557
+  ],
+  "bbox_min": [
+   4.774,
+   4.701,
+   1.465
+  ],
+  "bbox_max": [
+   4.831,
+   4.723,
+   1.641
+  ],
+  "extent": [
+   0.058,
+   0.022,
+   0.176
+  ],
+  "observation_frames": [
+   84
+  ],
+  "n_observations": 1,
+  "merged_tracker_ids": []
+ },
+ "r1_o117": {
+  "uid": "r1_o117",
+  "uid_int": 42,
+  "room": 1,
+  "obj_id": 117,
+  "class_name": "beam",
+  "class_votes": {
+   "beam": 1.98,
+   "balustrade": 1.95
+  },
+  "n_points": 15040,
+  "centroid": [
+   3.213,
+   2.769,
+   2.933
+  ],
+  "bbox_min": [
+   2.17,
+   2.665,
+   2.802
+  ],
+  "bbox_max": [
+   4.253,
+   2.909,
+   3.107
+  ],
+  "extent": [
+   2.083,
+   0.244,
+   0.306
+  ],
+  "observation_frames": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "n_observations": 6,
+  "merged_tracker_ids": []
+ },
+ "r1_o131": {
+  "uid": "r1_o131",
+  "uid_int": 43,
+  "room": 1,
+  "obj_id": 131,
+  "class_name": "sand",
+  "class_votes": {
+   "sand": 1.0
+  },
+  "n_points": 4381,
+  "centroid": [
+   11.774,
+   9.613,
+   -0.238
+  ],
+  "bbox_min": [
+   11.43,
+   8.577,
+   -0.363
+  ],
+  "bbox_max": [
+   12.391,
+   11.057,
+   -0.167
+  ],
+  "extent": [
+   0.96,
+   2.48,
+   0.195
+  ],
+  "observation_frames": [
+   180,
+   218
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r1_o136": {
+  "uid": "r1_o136",
+  "uid_int": 44,
+  "room": 1,
+  "obj_id": 136,
+  "class_name": "beam",
+  "class_votes": {
+   "beam": 1.0
+  },
+  "n_points": 2443,
+  "centroid": [
+   10.311,
+   12.105,
+   3.164
+  ],
+  "bbox_min": [
+   9.771,
+   10.931,
+   3.058
+  ],
+  "bbox_max": [
+   11.013,
+   12.645,
+   3.328
+  ],
+  "extent": [
+   1.243,
+   1.714,
+   0.27
+  ],
+  "observation_frames": [
+   180,
+   236
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r1_o139": {
+  "uid": "r1_o139",
+  "uid_int": 45,
+  "room": 1,
+  "obj_id": 139,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 1.0
+  },
+  "n_points": 12,
+  "centroid": [
+   -1.779,
+   8.509,
+   2.659
+  ],
+  "bbox_min": [
+   -1.798,
+   8.493,
+   2.641
+  ],
+  "bbox_max": [
+   -1.762,
+   8.523,
+   2.668
+  ],
+  "extent": [
+   0.036,
+   0.03,
+   0.026
+  ],
+  "observation_frames": [
+   408
+  ],
+  "n_observations": 1,
+  "merged_tracker_ids": []
+ },
+ "r1_o143": {
+  "uid": "r1_o143",
+  "uid_int": 46,
+  "room": 1,
+  "obj_id": 143,
+  "class_name": "beam",
+  "class_votes": {
+   "beam": 1.0
+  },
+  "n_points": 8594,
+  "centroid": [
+   9.363,
+   8.467,
+   1.988
+  ],
+  "bbox_min": [
+   8.896,
+   5.056,
+   0.203
+  ],
+  "bbox_max": [
+   9.767,
+   11.586,
+   3.749
+  ],
+  "extent": [
+   0.871,
+   6.53,
+   3.546
+  ],
+  "observation_frames": [
+   104,
+   180
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r1_o145": {
+  "uid": "r1_o145",
+  "uid_int": 47,
+  "room": 1,
+  "obj_id": 145,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 1.0
+  },
+  "n_points": 17,
+  "centroid": [
+   -1.871,
+   8.402,
+   2.956
+  ],
+  "bbox_min": [
+   -1.896,
+   8.38,
+   2.942
+  ],
+  "bbox_max": [
+   -1.849,
+   8.431,
+   2.968
+  ],
+  "extent": [
+   0.047,
+   0.052,
+   0.026
+  ],
+  "observation_frames": [
+   408
+  ],
+  "n_observations": 1,
+  "merged_tracker_ids": []
+ },
+ "r2_o0": {
+  "uid": "r2_o0",
+  "uid_int": 48,
+  "room": 2,
+  "obj_id": 0,
+  "class_name": "jacuzzi",
+  "class_votes": {
+   "jacuzzi": 1.98
+  },
+  "n_points": 88580,
+  "centroid": [
+   1.056,
+   10.415,
+   -0.344
+  ],
+  "bbox_min": [
+   -0.476,
+   7.51,
+   -0.454
+  ],
+  "bbox_max": [
+   2.018,
+   13.494,
+   -0.195
+  ],
+  "extent": [
+   2.494,
+   5.983,
+   0.26
+  ],
+  "observation_frames": [
+   420,
+   422,
+   424,
+   426,
+   428,
+   430
+  ],
+  "n_observations": 6,
+  "merged_tracker_ids": []
+ },
+ "r2_o3": {
+  "uid": "r2_o3",
+  "uid_int": 49,
+  "room": 2,
+  "obj_id": 3,
+  "class_name": "wood",
+  "class_votes": {
+   "wood": 1.98,
+   "fence": 1.0
+  },
+  "n_points": 88224,
+  "centroid": [
+   1.004,
+   8.515,
+   2.129
+  ],
+  "bbox_min": [
+   -0.144,
+   7.099,
+   -0.243
+  ],
+  "bbox_max": [
+   2.122,
+   9.843,
+   4.378
+  ],
+  "extent": [
+   2.266,
+   2.744,
+   4.621
+  ],
+  "observation_frames": [
+   420,
+   422,
+   424,
+   426
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r2_o10": {
+  "uid": "r2_o10",
+  "uid_int": 50,
+  "room": 2,
+  "obj_id": 10,
+  "class_name": "fence",
+  "class_votes": {
+   "fence": 1.0,
+   "wood": 0.99
+  },
+  "n_points": 327336,
+  "centroid": [
+   1.914,
+   12.317,
+   1.544
+  ],
+  "bbox_min": [
+   1.687,
+   10.017,
+   -0.412
+  ],
+  "bbox_max": [
+   2.152,
+   14.827,
+   4.191
+  ],
+  "extent": [
+   0.465,
+   4.81,
+   4.603
+  ],
+  "observation_frames": [
+   420,
+   422,
+   424,
+   426,
+   428,
+   430
+  ],
+  "n_observations": 6,
+  "merged_tracker_ids": []
+ },
+ "r2_o4": {
+  "uid": "r2_o4",
+  "uid_int": 51,
+  "room": 2,
+  "obj_id": 4,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 3.89
+  },
+  "n_points": 20946,
+  "centroid": [
+   1.83,
+   13.858,
+   2.204
+  ],
+  "bbox_min": [
+   1.714,
+   11.555,
+   1.846
+  ],
+  "bbox_max": [
+   2.012,
+   15.539,
+   2.951
+  ],
+  "extent": [
+   0.298,
+   3.984,
+   1.105
+  ],
+  "observation_frames": [
+   430,
+   432,
+   434,
+   436,
+   438,
+   440
+  ],
+  "n_observations": 6,
+  "merged_tracker_ids": []
+ },
+ "r2_o9": {
+  "uid": "r2_o9",
+  "uid_int": 52,
+  "room": 2,
+  "obj_id": 9,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 5.84
+  },
+  "n_points": 42769,
+  "centroid": [
+   1.761,
+   14.889,
+   1.695
+  ],
+  "bbox_min": [
+   1.602,
+   12.15,
+   1.445
+  ],
+  "bbox_max": [
+   1.925,
+   16.959,
+   1.931
+  ],
+  "extent": [
+   0.324,
+   4.809,
+   0.487
+  ],
+  "observation_frames": [
+   430,
+   432,
+   434,
+   436,
+   438,
+   440,
+   442,
+   444
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r2_o18": {
+  "uid": "r2_o18",
+  "uid_int": 53,
+  "room": 2,
+  "obj_id": 18,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 4.97
+  },
+  "n_points": 30074,
+  "centroid": [
+   1.665,
+   16.202,
+   0.612
+  ],
+  "bbox_min": [
+   1.444,
+   14.528,
+   0.373
+  ],
+  "bbox_max": [
+   1.808,
+   18.045,
+   0.824
+  ],
+  "extent": [
+   0.364,
+   3.517,
+   0.451
+  ],
+  "observation_frames": [
+   430,
+   432,
+   434,
+   436,
+   438,
+   440,
+   442,
+   444,
+   446,
+   448
+  ],
+  "n_observations": 10,
+  "merged_tracker_ids": []
+ },
+ "r2_o19": {
+  "uid": "r2_o19",
+  "uid_int": 54,
+  "room": 2,
+  "obj_id": 19,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 5.95
+  },
+  "n_points": 42581,
+  "centroid": [
+   1.757,
+   14.836,
+   1.007
+  ],
+  "bbox_min": [
+   1.592,
+   12.137,
+   0.752
+  ],
+  "bbox_max": [
+   1.917,
+   16.953,
+   1.239
+  ],
+  "extent": [
+   0.324,
+   4.816,
+   0.487
+  ],
+  "observation_frames": [
+   430,
+   432,
+   434,
+   436,
+   438,
+   440,
+   442,
+   444
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r2_o30": {
+  "uid": "r2_o30",
+  "uid_int": 55,
+  "room": 2,
+  "obj_id": 30,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 5.87
+  },
+  "n_points": 39959,
+  "centroid": [
+   1.745,
+   15.281,
+   2.369
+  ],
+  "bbox_min": [
+   1.495,
+   11.54,
+   2.069
+  ],
+  "bbox_max": [
+   2.002,
+   18.091,
+   2.645
+  ],
+  "extent": [
+   0.508,
+   6.551,
+   0.576
+  ],
+  "observation_frames": [
+   430,
+   432,
+   434,
+   436,
+   438,
+   440,
+   442,
+   444,
+   446
+  ],
+  "n_observations": 9,
+  "merged_tracker_ids": []
+ },
+ "r2_o41": {
+  "uid": "r2_o41",
+  "uid_int": 56,
+  "room": 2,
+  "obj_id": 41,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 5.97
+  },
+  "n_points": 38581,
+  "centroid": [
+   1.679,
+   16.262,
+   1.294
+  ],
+  "bbox_min": [
+   1.45,
+   14.531,
+   1.05
+  ],
+  "bbox_max": [
+   1.821,
+   18.074,
+   1.525
+  ],
+  "extent": [
+   0.371,
+   3.543,
+   0.475
+  ],
+  "observation_frames": [
+   430,
+   432,
+   434,
+   436,
+   438,
+   440,
+   442,
+   444,
+   446,
+   448
+  ],
+  "n_observations": 10,
+  "merged_tracker_ids": []
+ },
+ "r2_o63": {
+  "uid": "r2_o63",
+  "uid_int": 57,
+  "room": 2,
+  "obj_id": 63,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 3.98
+  },
+  "n_points": 18183,
+  "centroid": [
+   1.824,
+   13.406,
+   0.716
+  ],
+  "bbox_min": [
+   1.735,
+   11.445,
+   0.55
+  ],
+  "bbox_max": [
+   1.967,
+   14.571,
+   0.893
+  ],
+  "extent": [
+   0.232,
+   3.126,
+   0.343
+  ],
+  "observation_frames": [
+   430,
+   432,
+   434,
+   436,
+   438
+  ],
+  "n_observations": 5,
+  "merged_tracker_ids": []
+ },
+ "r2_o6": {
+  "uid": "r2_o6",
+  "uid_int": 58,
+  "room": 2,
+  "obj_id": 6,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 4.96
+  },
+  "n_points": 29796,
+  "centroid": [
+   1.66,
+   16.632,
+   1.963
+  ],
+  "bbox_min": [
+   1.469,
+   15.22,
+   1.706
+  ],
+  "bbox_max": [
+   1.798,
+   18.103,
+   2.224
+  ],
+  "extent": [
+   0.329,
+   2.883,
+   0.518
+  ],
+  "observation_frames": [
+   432,
+   434,
+   436,
+   438,
+   440,
+   442,
+   444,
+   446,
+   448
+  ],
+  "n_observations": 9,
+  "merged_tracker_ids": []
+ },
+ "r2_o20": {
+  "uid": "r2_o20",
+  "uid_int": 59,
+  "room": 2,
+  "obj_id": 20,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 2.99
+  },
+  "n_points": 10404,
+  "centroid": [
+   1.822,
+   13.665,
+   1.404
+  ],
+  "bbox_min": [
+   1.761,
+   12.328,
+   1.209
+  ],
+  "bbox_max": [
+   1.889,
+   14.594,
+   1.593
+  ],
+  "extent": [
+   0.129,
+   2.266,
+   0.384
+  ],
+  "observation_frames": [
+   432,
+   434,
+   436,
+   438
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r2_o48": {
+  "uid": "r2_o48",
+  "uid_int": 60,
+  "room": 2,
+  "obj_id": 48,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 4.97
+  },
+  "n_points": 44130,
+  "centroid": [
+   1.686,
+   15.742,
+   0.287
+  ],
+  "bbox_min": [
+   1.447,
+   12.862,
+   -0.012
+  ],
+  "bbox_max": [
+   1.843,
+   18.048,
+   0.535
+  ],
+  "extent": [
+   0.396,
+   5.186,
+   0.547
+  ],
+  "observation_frames": [
+   434,
+   436,
+   438,
+   440,
+   442,
+   444,
+   446,
+   448
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r2_o32": {
+  "uid": "r2_o32",
+  "uid_int": 61,
+  "room": 2,
+  "obj_id": 32,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 1.0
+  },
+  "n_points": 11963,
+  "centroid": [
+   1.585,
+   17.374,
+   0.893
+  ],
+  "bbox_min": [
+   1.445,
+   16.73,
+   0.708
+  ],
+  "bbox_max": [
+   1.716,
+   18.059,
+   1.087
+  ],
+  "extent": [
+   0.271,
+   1.33,
+   0.379
+  ],
+  "observation_frames": [
+   438,
+   440,
+   442,
+   444,
+   446,
+   448
+  ],
+  "n_observations": 6,
+  "merged_tracker_ids": []
+ },
+ "r2_o49": {
+  "uid": "r2_o49",
+  "uid_int": 62,
+  "room": 2,
+  "obj_id": 49,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 2.0
+  },
+  "n_points": 12135,
+  "centroid": [
+   1.601,
+   17.367,
+   1.577
+  ],
+  "bbox_min": [
+   1.462,
+   16.729,
+   1.386
+  ],
+  "bbox_max": [
+   1.736,
+   18.109,
+   1.774
+  ],
+  "extent": [
+   0.274,
+   1.38,
+   0.387
+  ],
+  "observation_frames": [
+   438,
+   440,
+   442,
+   444,
+   446,
+   448
+  ],
+  "n_observations": 6,
+  "merged_tracker_ids": []
+ },
+ "r2_o13": {
+  "uid": "r2_o13",
+  "uid_int": 63,
+  "room": 2,
+  "obj_id": 13,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 1.97
+  },
+  "n_points": 36046,
+  "centroid": [
+   1.577,
+   18.023,
+   1.193
+  ],
+  "bbox_min": [
+   1.322,
+   17.575,
+   -0.362
+  ],
+  "bbox_max": [
+   1.796,
+   18.619,
+   2.773
+  ],
+  "extent": [
+   0.474,
+   1.044,
+   3.135
+  ],
+  "observation_frames": [
+   440,
+   442,
+   444,
+   446,
+   448
+  ],
+  "n_observations": 5,
+  "merged_tracker_ids": []
+ },
+ "r2_o11": {
+  "uid": "r2_o11",
+  "uid_int": 64,
+  "room": 2,
+  "obj_id": 11,
+  "class_name": "lead to",
+  "class_votes": {
+   "lead to": 1.0,
+   "rail": 0.94
+  },
+  "n_points": 3366,
+  "centroid": [
+   1.58,
+   18.521,
+   0.021
+  ],
+  "bbox_min": [
+   1.033,
+   18.261,
+   -0.13
+  ],
+  "bbox_max": [
+   2.338,
+   18.898,
+   0.132
+  ],
+  "extent": [
+   1.305,
+   0.637,
+   0.262
+  ],
+  "observation_frames": [
+   442,
+   444,
+   446,
+   448
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r2_o35": {
+  "uid": "r2_o35",
+  "uid_int": 65,
+  "room": 2,
+  "obj_id": 35,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 1.91
+  },
+  "n_points": 11897,
+  "centroid": [
+   1.732,
+   20.209,
+   1.601
+  ],
+  "bbox_min": [
+   1.525,
+   19.791,
+   -0.111
+  ],
+  "bbox_max": [
+   1.946,
+   20.412,
+   3.291
+  ],
+  "extent": [
+   0.421,
+   0.621,
+   3.403
+  ],
+  "observation_frames": [
+   446,
+   448
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r2_o2": {
+  "uid": "r2_o2",
+  "uid_int": 66,
+  "room": 2,
+  "obj_id": 2,
+  "class_name": "dirt field",
+  "class_votes": {
+   "dirt field": 1.0
+  },
+  "n_points": 18,
+  "centroid": [
+   1.62,
+   20.642,
+   -0.71
+  ],
+  "bbox_min": [
+   1.597,
+   20.615,
+   -0.712
+  ],
+  "bbox_max": [
+   1.644,
+   20.674,
+   -0.708
+  ],
+  "extent": [
+   0.047,
+   0.059,
+   0.004
+  ],
+  "observation_frames": [
+   442,
+   444,
+   446,
+   448
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r3_o29": {
+  "uid": "r3_o29",
+  "uid_int": 67,
+  "room": 3,
+  "obj_id": 29,
+  "class_name": "hut",
+  "class_votes": {
+   "hut": 1.9,
+   "pillar": 1.87,
+   "beach": 1.87,
+   "sea": 0.99,
+   "desert": 0.97
+  },
+  "n_points": 64123,
+  "centroid": [
+   2.867,
+   21.363,
+   -0.547
+  ],
+  "bbox_min": [
+   0.598,
+   20.128,
+   -0.609
+  ],
+  "bbox_max": [
+   6.29,
+   22.674,
+   -0.449
+  ],
+  "extent": [
+   5.692,
+   2.546,
+   0.159
+  ],
+  "observation_frames": [
+   450,
+   452,
+   454,
+   456,
+   458,
+   460,
+   462,
+   464,
+   466,
+   468,
+   470,
+   472
+  ],
+  "n_observations": 12,
+  "merged_tracker_ids": []
+ },
+ "r3_o48": {
+  "uid": "r3_o48",
+  "uid_int": 68,
+  "room": 3,
+  "obj_id": 48,
+  "class_name": "hut",
+  "class_votes": {
+   "hut": 3.58
+  },
+  "n_points": 96868,
+  "centroid": [
+   5.048,
+   18.727,
+   2.57
+  ],
+  "bbox_min": [
+   2.412,
+   17.934,
+   0.091
+  ],
+  "bbox_max": [
+   6.657,
+   20.278,
+   3.759
+  ],
+  "extent": [
+   4.245,
+   2.344,
+   3.668
+  ],
+  "observation_frames": [
+   450,
+   452,
+   454,
+   456,
+   458,
+   460,
+   462,
+   464,
+   466,
+   468,
+   470,
+   472
+  ],
+  "n_observations": 12,
+  "merged_tracker_ids": []
+ },
+ "r3_o98": {
+  "uid": "r3_o98",
+  "uid_int": 69,
+  "room": 3,
+  "obj_id": 98,
+  "class_name": "dirt field",
+  "class_votes": {
+   "dirt field": 1.0
+  },
+  "n_points": 2908,
+  "centroid": [
+   1.416,
+   18.062,
+   1.065
+  ],
+  "bbox_min": [
+   1.373,
+   17.951,
+   0.263
+  ],
+  "bbox_max": [
+   1.444,
+   18.163,
+   1.858
+  ],
+  "extent": [
+   0.071,
+   0.212,
+   1.595
+  ],
+  "observation_frames": [
+   450
+  ],
+  "n_observations": 1,
+  "merged_tracker_ids": []
+ },
+ "r3_o117": {
+  "uid": "r3_o117",
+  "uid_int": 70,
+  "room": 3,
+  "obj_id": 117,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 1.0
+  },
+  "n_points": 1932,
+  "centroid": [
+   1.807,
+   18.448,
+   0.198
+  ],
+  "bbox_min": [
+   1.135,
+   18.354,
+   0.063
+  ],
+  "bbox_max": [
+   2.501,
+   18.536,
+   0.268
+  ],
+  "extent": [
+   1.366,
+   0.182,
+   0.205
+  ],
+  "observation_frames": [
+   450,
+   452
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r3_o10": {
+  "uid": "r3_o10",
+  "uid_int": 71,
+  "room": 3,
+  "obj_id": 10,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 1.99,
+   "hut": 1.0
+  },
+  "n_points": 15135,
+  "centroid": [
+   1.464,
+   19.961,
+   1.203
+  ],
+  "bbox_min": [
+   1.39,
+   19.854,
+   0.067
+  ],
+  "bbox_max": [
+   1.625,
+   20.151,
+   2.649
+  ],
+  "extent": [
+   0.235,
+   0.298,
+   2.581
+  ],
+  "observation_frames": [
+   452,
+   454,
+   456,
+   458
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r3_o28": {
+  "uid": "r3_o28",
+  "uid_int": 72,
+  "room": 3,
+  "obj_id": 28,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 3.86,
+   "hut": 1.0,
+   "desert": 0.96,
+   "other item": 0.93,
+   "plank": 0.92
+  },
+  "n_points": 21603,
+  "centroid": [
+   3.99,
+   20.118,
+   1.369
+  ],
+  "bbox_min": [
+   1.557,
+   19.885,
+   0.024
+  ],
+  "bbox_max": [
+   4.267,
+   20.269,
+   2.866
+  ],
+  "extent": [
+   2.71,
+   0.383,
+   2.842
+  ],
+  "observation_frames": [
+   450,
+   452,
+   454,
+   456,
+   458,
+   460,
+   462,
+   464,
+   466,
+   468,
+   470
+  ],
+  "n_observations": 11,
+  "merged_tracker_ids": []
+ },
+ "r3_o2": {
+  "uid": "r3_o2",
+  "uid_int": 73,
+  "room": 3,
+  "obj_id": 2,
+  "class_name": "boardwalk",
+  "class_votes": {
+   "boardwalk": 10.47,
+   "rail": 1.95,
+   "other item": 1.95,
+   "sea": 0.99,
+   "balustrade": 0.98
+  },
+  "n_points": 201010,
+  "centroid": [
+   6.229,
+   19.37,
+   0.017
+  ],
+  "bbox_min": [
+   2.715,
+   18.114,
+   -0.045
+  ],
+  "bbox_max": [
+   9.29,
+   20.565,
+   0.104
+  ],
+  "extent": [
+   6.575,
+   2.451,
+   0.149
+  ],
+  "observation_frames": [
+   460,
+   462,
+   464,
+   466,
+   468,
+   470,
+   472,
+   474,
+   476,
+   478,
+   480,
+   482,
+   484,
+   486,
+   488,
+   490,
+   492
+  ],
+  "n_observations": 17,
+  "merged_tracker_ids": []
+ },
+ "r3_o1": {
+  "uid": "r3_o1",
+  "uid_int": 74,
+  "room": 3,
+  "obj_id": 1,
+  "class_name": "balustrade",
+  "class_votes": {
+   "balustrade": 1.83,
+   "sea": 1.0,
+   "lead to": 0.96,
+   "log cabin": 0.62
+  },
+  "n_points": 16798,
+  "centroid": [
+   5.403,
+   18.524,
+   0.491
+  ],
+  "bbox_min": [
+   4.593,
+   18.237,
+   0.05
+  ],
+  "bbox_max": [
+   6.373,
+   18.791,
+   0.567
+  ],
+  "extent": [
+   1.78,
+   0.554,
+   0.517
+  ],
+  "observation_frames": [
+   464,
+   466,
+   468,
+   470,
+   472,
+   474,
+   476,
+   478,
+   480
+  ],
+  "n_observations": 9,
+  "merged_tracker_ids": []
+ },
+ "r3_o36": {
+  "uid": "r3_o36",
+  "uid_int": 75,
+  "room": 3,
+  "obj_id": 36,
+  "class_name": "rail",
+  "class_votes": {
+   "rail": 1.91,
+   "beam": 0.98,
+   "balustrade": 0.96,
+   "sea": 0.94,
+   "other item": 0.92
+  },
+  "n_points": 7084,
+  "centroid": [
+   6.686,
+   21.287,
+   0.151
+  ],
+  "bbox_min": [
+   5.346,
+   21.152,
+   -0.51
+  ],
+  "bbox_max": [
+   7.715,
+   21.388,
+   0.624
+  ],
+  "extent": [
+   2.369,
+   0.236,
+   1.134
+  ],
+  "observation_frames": [
+   468,
+   470,
+   472,
+   474,
+   476,
+   478,
+   480,
+   482,
+   484
+  ],
+  "n_observations": 9,
+  "merged_tracker_ids": []
+ },
+ "r3_o23": {
+  "uid": "r3_o23",
+  "uid_int": 76,
+  "room": 3,
+  "obj_id": 23,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 4.88,
+   "other item": 2.84,
+   "boardwalk": 1.98,
+   "sea": 0.98,
+   "rail": 0.97
+  },
+  "n_points": 26479,
+  "centroid": [
+   6.634,
+   20.223,
+   1.337
+  ],
+  "bbox_min": [
+   6.556,
+   20.11,
+   -0.001
+  ],
+  "bbox_max": [
+   6.828,
+   20.403,
+   2.702
+  ],
+  "extent": [
+   0.271,
+   0.293,
+   2.703
+  ],
+  "observation_frames": [
+   462,
+   464,
+   466,
+   468,
+   470,
+   472,
+   474,
+   476,
+   478,
+   480,
+   482,
+   484,
+   486,
+   488
+  ],
+  "n_observations": 14,
+  "merged_tracker_ids": []
+ },
+ "r3_o31": {
+  "uid": "r3_o31",
+  "uid_int": 77,
+  "room": 3,
+  "obj_id": 31,
+  "class_name": "lead to",
+  "class_votes": {
+   "lead to": 1.9,
+   "other item": 1.85,
+   "sea": 0.95,
+   "balustrade": 0.93
+  },
+  "n_points": 4702,
+  "centroid": [
+   6.865,
+   21.109,
+   -0.491
+  ],
+  "bbox_min": [
+   6.509,
+   20.841,
+   -0.528
+  ],
+  "bbox_max": [
+   7.184,
+   21.377,
+   -0.434
+  ],
+  "extent": [
+   0.675,
+   0.536,
+   0.094
+  ],
+  "observation_frames": [
+   462,
+   464,
+   466,
+   468,
+   470,
+   472,
+   474,
+   476,
+   478,
+   480,
+   482
+  ],
+  "n_observations": 11,
+  "merged_tracker_ids": []
+ },
+ "r3_o91": {
+  "uid": "r3_o91",
+  "uid_int": 78,
+  "room": 3,
+  "obj_id": 91,
+  "class_name": "sea",
+  "class_votes": {
+   "sea": 4.62
+  },
+  "n_points": 13337,
+  "centroid": [
+   6.911,
+   21.636,
+   -0.563
+  ],
+  "bbox_min": [
+   5.931,
+   21.109,
+   -0.655
+  ],
+  "bbox_max": [
+   9.358,
+   22.529,
+   -0.506
+  ],
+  "extent": [
+   3.427,
+   1.42,
+   0.149
+  ],
+  "observation_frames": [
+   474,
+   476,
+   478,
+   480,
+   482,
+   484,
+   486,
+   488,
+   490,
+   492
+  ],
+  "n_observations": 10,
+  "merged_tracker_ids": []
+ },
+ "r3_o55": {
+  "uid": "r3_o55",
+  "uid_int": 79,
+  "room": 3,
+  "obj_id": 55,
+  "class_name": "boardwalk",
+  "class_votes": {
+   "boardwalk": 0.98,
+   "pillar": 0.98,
+   "log cabin": 0.95
+  },
+  "n_points": 8060,
+  "centroid": [
+   7.081,
+   18.49,
+   0.945
+  ],
+  "bbox_min": [
+   6.957,
+   18.393,
+   0.059
+  ],
+  "bbox_max": [
+   7.296,
+   18.586,
+   2.175
+  ],
+  "extent": [
+   0.339,
+   0.192,
+   2.116
+  ],
+  "observation_frames": [
+   470,
+   472,
+   474,
+   476,
+   478,
+   480,
+   482,
+   484,
+   486
+  ],
+  "n_observations": 9,
+  "merged_tracker_ids": []
+ },
+ "r3_o75": {
+  "uid": "r3_o75",
+  "uid_int": 80,
+  "room": 3,
+  "obj_id": 75,
+  "class_name": "lead to",
+  "class_votes": {
+   "lead to": 1.0,
+   "pillar": 0.56
+  },
+  "n_points": 30331,
+  "centroid": [
+   6.764,
+   18.576,
+   1.934
+  ],
+  "bbox_min": [
+   6.558,
+   18.202,
+   0.105
+  ],
+  "bbox_max": [
+   6.929,
+   19.728,
+   3.047
+  ],
+  "extent": [
+   0.372,
+   1.526,
+   2.943
+  ],
+  "observation_frames": [
+   476,
+   478,
+   480,
+   482
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r3_o0": {
+  "uid": "r3_o0",
+  "uid_int": 81,
+  "room": 3,
+  "obj_id": 0,
+  "class_name": "rope",
+  "class_votes": {
+   "rope": 1.87
+  },
+  "n_points": 972,
+  "centroid": [
+   6.703,
+   19.731,
+   2.733
+  ],
+  "bbox_min": [
+   6.506,
+   19.17,
+   2.549
+  ],
+  "bbox_max": [
+   7.113,
+   19.887,
+   2.924
+  ],
+  "extent": [
+   0.607,
+   0.717,
+   0.375
+  ],
+  "observation_frames": [
+   478,
+   480,
+   482,
+   484
+  ],
+  "n_observations": 4,
+  "merged_tracker_ids": []
+ },
+ "r3_o130": {
+  "uid": "r3_o130",
+  "uid_int": 82,
+  "room": 3,
+  "obj_id": 130,
+  "class_name": "log cabin",
+  "class_votes": {
+   "log cabin": 1.0
+  },
+  "n_points": 1760,
+  "centroid": [
+   6.083,
+   18.689,
+   0.532
+  ],
+  "bbox_min": [
+   5.74,
+   18.537,
+   0.473
+  ],
+  "bbox_max": [
+   6.346,
+   18.791,
+   0.567
+  ],
+  "extent": [
+   0.607,
+   0.254,
+   0.094
+  ],
+  "observation_frames": [
+   478,
+   480
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r3_o68": {
+  "uid": "r3_o68",
+  "uid_int": 83,
+  "room": 3,
+  "obj_id": 68,
+  "class_name": "other item",
+  "class_votes": {
+   "other item": 2.82
+  },
+  "n_points": 11068,
+  "centroid": [
+   8.106,
+   21.113,
+   -0.083
+  ],
+  "bbox_min": [
+   7.21,
+   20.813,
+   -0.488
+  ],
+  "bbox_max": [
+   8.915,
+   21.475,
+   0.592
+  ],
+  "extent": [
+   1.705,
+   0.663,
+   1.08
+  ],
+  "observation_frames": [
+   476,
+   478,
+   480,
+   482,
+   484,
+   486,
+   488,
+   490,
+   492
+  ],
+  "n_observations": 9,
+  "merged_tracker_ids": []
+ },
+ "r3_o18": {
+  "uid": "r3_o18",
+  "uid_int": 84,
+  "room": 3,
+  "obj_id": 18,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 2.83,
+   "tub": 1.0,
+   "sea": 0.96,
+   "rail": 0.93
+  },
+  "n_points": 326,
+  "centroid": [
+   9.389,
+   20.406,
+   0.122
+  ],
+  "bbox_min": [
+   9.364,
+   20.334,
+   -0.015
+  ],
+  "bbox_max": [
+   9.44,
+   20.501,
+   0.272
+  ],
+  "extent": [
+   0.076,
+   0.167,
+   0.287
+  ],
+  "observation_frames": [
+   480,
+   482,
+   484,
+   486,
+   488,
+   490,
+   492
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r4_o0": {
+  "uid": "r4_o0",
+  "uid_int": 85,
+  "room": 4,
+  "obj_id": 0,
+  "class_name": "boardwalk",
+  "class_votes": {
+   "boardwalk": 5.89,
+   "log cabin": 0.96,
+   "pergola": 0.96
+  },
+  "n_points": 81369,
+  "centroid": [
+   9.855,
+   19.647,
+   -0.096
+  ],
+  "bbox_min": [
+   8.396,
+   18.282,
+   -0.149
+  ],
+  "bbox_max": [
+   11.582,
+   20.706,
+   -0.037
+  ],
+  "extent": [
+   3.185,
+   2.423,
+   0.113
+  ],
+  "observation_frames": [
+   494,
+   496,
+   498,
+   500,
+   502,
+   504,
+   506,
+   508
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r4_o1": {
+  "uid": "r4_o1",
+  "uid_int": 86,
+  "room": 4,
+  "obj_id": 1,
+  "class_name": "sea",
+  "class_votes": {
+   "sea": 5.74,
+   "beach": 0.93
+  },
+  "n_points": 9,
+  "centroid": [
+   10.131,
+   22.623,
+   -0.741
+  ],
+  "bbox_min": [
+   10.117,
+   22.606,
+   -0.746
+  ],
+  "bbox_max": [
+   10.148,
+   22.639,
+   -0.738
+  ],
+  "extent": [
+   0.031,
+   0.033,
+   0.008
+  ],
+  "observation_frames": [
+   496,
+   498,
+   500,
+   502,
+   504,
+   506,
+   508
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r4_o8": {
+  "uid": "r4_o8",
+  "uid_int": 87,
+  "room": 4,
+  "obj_id": 8,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 5.88,
+   "boardwalk": 0.97,
+   "hut": 0.96
+  },
+  "n_points": 32260,
+  "centroid": [
+   9.588,
+   20.461,
+   1.3
+  ],
+  "bbox_min": [
+   9.495,
+   20.356,
+   -0.107
+  ],
+  "bbox_max": [
+   9.774,
+   20.611,
+   2.669
+  ],
+  "extent": [
+   0.279,
+   0.255,
+   2.777
+  ],
+  "observation_frames": [
+   494,
+   496,
+   498,
+   500,
+   502,
+   504,
+   506,
+   508
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r4_o27": {
+  "uid": "r4_o27",
+  "uid_int": 88,
+  "room": 4,
+  "obj_id": 27,
+  "class_name": "blanket",
+  "class_votes": {
+   "blanket": 2.0
+  },
+  "n_points": 12762,
+  "centroid": [
+   10.39,
+   21.351,
+   -0.226
+  ],
+  "bbox_min": [
+   10.017,
+   20.786,
+   -0.539
+  ],
+  "bbox_max": [
+   11.296,
+   22.049,
+   -0.088
+  ],
+  "extent": [
+   1.28,
+   1.263,
+   0.45
+  ],
+  "observation_frames": [
+   494,
+   496,
+   498,
+   500,
+   502,
+   504,
+   506,
+   508
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r4_o28": {
+  "uid": "r4_o28",
+  "uid_int": 89,
+  "room": 4,
+  "obj_id": 28,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 1.0
+  },
+  "n_points": 8887,
+  "centroid": [
+   9.33,
+   21.473,
+   -0.334
+  ],
+  "bbox_min": [
+   8.697,
+   21.233,
+   -0.419
+  ],
+  "bbox_max": [
+   9.815,
+   21.7,
+   -0.24
+  ],
+  "extent": [
+   1.118,
+   0.467,
+   0.178
+  ],
+  "observation_frames": [
+   494,
+   496,
+   498,
+   500,
+   502
+  ],
+  "n_observations": 5,
+  "merged_tracker_ids": []
+ },
+ "r4_o32": {
+  "uid": "r4_o32",
+  "uid_int": 90,
+  "room": 4,
+  "obj_id": 32,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 4.81,
+   "blanket": 0.98,
+   "other item": 0.97,
+   "water": 0.96
+  },
+  "n_points": 35,
+  "centroid": [
+   11.851,
+   20.52,
+   2.667
+  ],
+  "bbox_min": [
+   11.837,
+   20.498,
+   2.614
+  ],
+  "bbox_max": [
+   11.867,
+   20.538,
+   2.717
+  ],
+  "extent": [
+   0.03,
+   0.04,
+   0.102
+  ],
+  "observation_frames": [
+   494,
+   496,
+   498,
+   500,
+   502,
+   504,
+   506,
+   508
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r4_o33": {
+  "uid": "r4_o33",
+  "uid_int": 91,
+  "room": 4,
+  "obj_id": 33,
+  "class_name": "beam",
+  "class_votes": {
+   "beam": 2.97,
+   "pillar": 1.97
+  },
+  "n_points": 14993,
+  "centroid": [
+   10.607,
+   19.284,
+   1.66
+  ],
+  "bbox_min": [
+   10.524,
+   19.172,
+   -0.079
+  ],
+  "bbox_max": [
+   10.727,
+   19.373,
+   3.391
+  ],
+  "extent": [
+   0.203,
+   0.201,
+   3.469
+  ],
+  "observation_frames": [
+   494,
+   496,
+   498,
+   500,
+   502,
+   504,
+   506,
+   508
+  ],
+  "n_observations": 8,
+  "merged_tracker_ids": []
+ },
+ "r4_o59": {
+  "uid": "r4_o59",
+  "uid_int": 92,
+  "room": 4,
+  "obj_id": 59,
+  "class_name": "blanket",
+  "class_votes": {
+   "blanket": 1.0
+  },
+  "n_points": 11689,
+  "centroid": [
+   9.714,
+   18.467,
+   1.376
+  ],
+  "bbox_min": [
+   9.62,
+   18.298,
+   -0.06
+  ],
+  "bbox_max": [
+   9.86,
+   18.565,
+   2.922
+  ],
+  "extent": [
+   0.24,
+   0.267,
+   2.982
+  ],
+  "observation_frames": [
+   500,
+   502
+  ],
+  "n_observations": 2,
+  "merged_tracker_ids": []
+ },
+ "r4_o60": {
+  "uid": "r4_o60",
+  "uid_int": 93,
+  "room": 4,
+  "obj_id": 60,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 2.0
+  },
+  "n_points": 6304,
+  "centroid": [
+   10.098,
+   18.753,
+   1.322
+  ],
+  "bbox_min": [
+   9.167,
+   18.3,
+   1.181
+  ],
+  "bbox_max": [
+   10.548,
+   19.187,
+   1.472
+  ],
+  "extent": [
+   1.381,
+   0.886,
+   0.291
+  ],
+  "observation_frames": [
+   496,
+   498,
+   500,
+   502,
+   504,
+   506,
+   508
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r4_o61": {
+  "uid": "r4_o61",
+  "uid_int": 94,
+  "room": 4,
+  "obj_id": 61,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 2.0
+  },
+  "n_points": 7399,
+  "centroid": [
+   10.094,
+   18.759,
+   1.63
+  ],
+  "bbox_min": [
+   9.173,
+   18.306,
+   1.472
+  ],
+  "bbox_max": [
+   10.553,
+   19.192,
+   1.805
+  ],
+  "extent": [
+   1.379,
+   0.886,
+   0.332
+  ],
+  "observation_frames": [
+   496,
+   498,
+   500,
+   502,
+   504,
+   506,
+   508
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r4_o64": {
+  "uid": "r4_o64",
+  "uid_int": 95,
+  "room": 4,
+  "obj_id": 64,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 1.0
+  },
+  "n_points": 6315,
+  "centroid": [
+   10.115,
+   18.781,
+   1.927
+  ],
+  "bbox_min": [
+   9.179,
+   18.317,
+   1.796
+  ],
+  "bbox_max": [
+   10.561,
+   19.193,
+   2.087
+  ],
+  "extent": [
+   1.382,
+   0.876,
+   0.291
+  ],
+  "observation_frames": [
+   496,
+   498,
+   500,
+   502,
+   504,
+   506,
+   508
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r4_o65": {
+  "uid": "r4_o65",
+  "uid_int": 96,
+  "room": 4,
+  "obj_id": 65,
+  "class_name": "plank",
+  "class_votes": {
+   "plank": 1.99
+  },
+  "n_points": 6745,
+  "centroid": [
+   10.053,
+   18.707,
+   1.02
+  ],
+  "bbox_min": [
+   9.153,
+   18.297,
+   0.874
+  ],
+  "bbox_max": [
+   10.546,
+   19.176,
+   1.179
+  ],
+  "extent": [
+   1.393,
+   0.879,
+   0.305
+  ],
+  "observation_frames": [
+   496,
+   498,
+   500,
+   502,
+   504,
+   506,
+   508
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r5_o10": {
+  "uid": "r5_o10",
+  "uid_int": 97,
+  "room": 5,
+  "obj_id": 10,
+  "class_name": "boardwalk",
+  "class_votes": {
+   "boardwalk": 3.91,
+   "rail": 0.99,
+   "picnic table": 0.99,
+   "stone": 0.98
+  },
+  "n_points": 57013,
+  "centroid": [
+   13.595,
+   18.143,
+   -0.016
+  ],
+  "bbox_min": [
+   12.361,
+   16.764,
+   -0.446
+  ],
+  "bbox_max": [
+   14.897,
+   19.518,
+   0.069
+  ],
+  "extent": [
+   2.537,
+   2.754,
+   0.515
+  ],
+  "observation_frames": [
+   530,
+   532,
+   536,
+   538,
+   540,
+   544,
+   546
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r5_o12": {
+  "uid": "r5_o12",
+  "uid_int": 98,
+  "room": 5,
+  "obj_id": 12,
+  "class_name": "plain",
+  "class_votes": {
+   "plain": 6.93,
+   "desert": 2.94,
+   "sea": 0.99
+  },
+  "n_points": 274954,
+  "centroid": [
+   18.53,
+   19.07,
+   -0.669
+  ],
+  "bbox_min": [
+   15.921,
+   14.729,
+   -0.783
+  ],
+  "bbox_max": [
+   20.997,
+   23.656,
+   -0.514
+  ],
+  "extent": [
+   5.075,
+   8.927,
+   0.269
+  ],
+  "observation_frames": [
+   562,
+   564,
+   568,
+   570,
+   572,
+   576,
+   578,
+   580,
+   582,
+   584,
+   586
+  ],
+  "n_observations": 11,
+  "merged_tracker_ids": []
+ },
+ "r5_o36": {
+  "uid": "r5_o36",
+  "uid_int": 99,
+  "room": 5,
+  "obj_id": 36,
+  "class_name": "log cabin",
+  "class_votes": {
+   "log cabin": 0.97,
+   "blanket": 0.96
+  },
+  "n_points": 7393,
+  "centroid": [
+   10.996,
+   21.139,
+   -0.183
+  ],
+  "bbox_min": [
+   10.569,
+   20.744,
+   -0.389
+  ],
+  "bbox_max": [
+   11.413,
+   21.801,
+   -0.049
+  ],
+  "extent": [
+   0.844,
+   1.057,
+   0.34
+  ],
+  "observation_frames": [
+   510,
+   512,
+   514
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ },
+ "r5_o44": {
+  "uid": "r5_o44",
+  "uid_int": 100,
+  "room": 5,
+  "obj_id": 44,
+  "class_name": "sea",
+  "class_votes": {
+   "sea": 1.87,
+   "beach": 1.0,
+   "other item": 0.95
+  },
+  "n_points": 35518,
+  "centroid": [
+   12.887,
+   21.296,
+   -0.613
+  ],
+  "bbox_min": [
+   11.55,
+   19.479,
+   -0.691
+  ],
+  "bbox_max": [
+   14.839,
+   22.677,
+   -0.538
+  ],
+  "extent": [
+   3.289,
+   3.198,
+   0.153
+  ],
+  "observation_frames": [
+   510,
+   512,
+   514,
+   516,
+   518,
+   520,
+   522,
+   524,
+   528,
+   530
+  ],
+  "n_observations": 10,
+  "merged_tracker_ids": []
+ },
+ "r5_o49": {
+  "uid": "r5_o49",
+  "uid_int": 101,
+  "room": 5,
+  "obj_id": 49,
+  "class_name": "blanket",
+  "class_votes": {
+   "blanket": 1.0,
+   "pillar": 1.0,
+   "hut": 0.99
+  },
+  "n_points": 11334,
+  "centroid": [
+   10.485,
+   19.33,
+   1.355
+  ],
+  "bbox_min": [
+   10.38,
+   19.228,
+   0.136
+  ],
+  "bbox_max": [
+   10.61,
+   19.425,
+   2.519
+  ],
+  "extent": [
+   0.229,
+   0.198,
+   2.383
+  ],
+  "observation_frames": [
+   510,
+   512,
+   514
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ },
+ "r5_o50": {
+  "uid": "r5_o50",
+  "uid_int": 102,
+  "room": 5,
+  "obj_id": 50,
+  "class_name": "other item",
+  "class_votes": {
+   "other item": 1.99,
+   "beam": 0.98,
+   "water": 0.98
+  },
+  "n_points": 1083,
+  "centroid": [
+   12.966,
+   19.757,
+   2.304
+  ],
+  "bbox_min": [
+   12.851,
+   19.576,
+   2.127
+  ],
+  "bbox_max": [
+   13.145,
+   19.87,
+   2.57
+  ],
+  "extent": [
+   0.294,
+   0.294,
+   0.443
+  ],
+  "observation_frames": [
+   510,
+   512,
+   514,
+   516,
+   518,
+   520
+  ],
+  "n_observations": 6,
+  "merged_tracker_ids": []
+ },
+ "r5_o59": {
+  "uid": "r5_o59",
+  "uid_int": 103,
+  "room": 5,
+  "obj_id": 59,
+  "class_name": "hut",
+  "class_votes": {
+   "hut": 1.55,
+   "canopy": 0.67
+  },
+  "n_points": 29917,
+  "centroid": [
+   13.768,
+   18.093,
+   2.485
+  ],
+  "bbox_min": [
+   12.753,
+   17.183,
+   -0.008
+  ],
+  "bbox_max": [
+   15.184,
+   18.875,
+   3.219
+  ],
+  "extent": [
+   2.431,
+   1.691,
+   3.228
+  ],
+  "observation_frames": [
+   530,
+   532,
+   536,
+   538,
+   540,
+   544
+  ],
+  "n_observations": 6,
+  "merged_tracker_ids": []
+ },
+ "r5_o65": {
+  "uid": "r5_o65",
+  "uid_int": 104,
+  "room": 5,
+  "obj_id": 65,
+  "class_name": "canopy",
+  "class_votes": {
+   "canopy": 1.0,
+   "salt": 0.98,
+   "shed": 0.83
+  },
+  "n_points": 50991,
+  "centroid": [
+   12.478,
+   18.897,
+   3.025
+  ],
+  "bbox_min": [
+   11.075,
+   17.323,
+   2.832
+  ],
+  "bbox_max": [
+   13.777,
+   20.365,
+   3.192
+  ],
+  "extent": [
+   2.702,
+   3.042,
+   0.36
+  ],
+  "observation_frames": [
+   510,
+   512,
+   514,
+   516,
+   518,
+   520,
+   522,
+   524,
+   528
+  ],
+  "n_observations": 9,
+  "merged_tracker_ids": []
+ },
+ "r5_o69": {
+  "uid": "r5_o69",
+  "uid_int": 105,
+  "room": 5,
+  "obj_id": 69,
+  "class_name": "other item",
+  "class_votes": {
+   "other item": 1.52,
+   "blanket": 1.48,
+   "hay": 1.0,
+   "boardwalk": 0.69
+  },
+  "n_points": 231,
+  "centroid": [
+   15.523,
+   16.453,
+   0.14
+  ],
+  "bbox_min": [
+   15.495,
+   16.41,
+   -0.06
+  ],
+  "bbox_max": [
+   15.564,
+   16.481,
+   0.343
+  ],
+  "extent": [
+   0.069,
+   0.071,
+   0.404
+  ],
+  "observation_frames": [
+   528,
+   530,
+   532,
+   536,
+   538,
+   540,
+   544
+  ],
+  "n_observations": 7,
+  "merged_tracker_ids": []
+ },
+ "r5_o86": {
+  "uid": "r5_o86",
+  "uid_int": 106,
+  "room": 5,
+  "obj_id": 86,
+  "class_name": "pillar",
+  "class_votes": {
+   "pillar": 1.99,
+   "beam": 1.0
+  },
+  "n_points": 15276,
+  "centroid": [
+   11.777,
+   20.31,
+   1.315
+  ],
+  "bbox_min": [
+   11.564,
+   19.86,
+   0.254
+  ],
+  "bbox_max": [
+   12.368,
+   20.589,
+   2.389
+  ],
+  "extent": [
+   0.804,
+   0.729,
+   2.135
+  ],
+  "observation_frames": [
+   520,
+   522,
+   528
+  ],
+  "n_observations": 3,
+  "merged_tracker_ids": []
+ }
+}

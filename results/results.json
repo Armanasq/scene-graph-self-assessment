@@ -1,0 +1,173 @@
+{
+ "n_objects": 106,
+ "n_multi_obs": 96,
+ "E1_wrong_label/all": {
+  "n": 106,
+  "failures": 90,
+  "vote_agreement": [
+   0.567,
+   0.42,
+   0.69
+  ],
+  "n_labels": [
+   0.558,
+   0.409,
+   0.686
+  ],
+  "vote_total": [
+   0.366,
+   0.219,
+   0.526
+  ],
+  "n_observations": [
+   0.415,
+   0.263,
+   0.569
+  ],
+  "track_span_frames": [
+   0.537,
+   0.366,
+   0.711
+  ],
+  "max_gap_keyframes": [
+   0.405,
+   0.27,
+   0.541
+  ],
+  "n_points": [
+   0.395,
+   0.231,
+   0.561
+  ],
+  "_best": [
+   0.567,
+   "vote_agreement"
+  ],
+  "_pass": []
+ },
+ "E1_wrong_label/multi_obs": {
+  "n": 96,
+  "failures": 82,
+  "vote_agreement": [
+   0.567,
+   0.411,
+   0.717
+  ],
+  "n_labels": [
+   0.555,
+   0.4,
+   0.711
+  ],
+  "vote_total": [
+   0.361,
+   0.201,
+   0.533
+  ],
+  "n_observations": [
+   0.416,
+   0.242,
+   0.596
+  ],
+  "track_span_frames": [
+   0.569,
+   0.366,
+   0.749
+  ],
+  "max_gap_keyframes": [
+   0.386,
+   0.237,
+   0.531
+  ],
+  "n_points": [
+   0.389,
+   0.208,
+   0.609
+  ]
+ },
+ "E2_impure_segment/all": {
+  "n": 106,
+  "failures": 3,
+  "vote_agreement": [
+   0.472,
+   0.228,
+   0.914
+  ],
+  "n_labels": [
+   0.437,
+   0.226,
+   0.806
+  ],
+  "vote_total": [
+   0.66,
+   0.471,
+   0.89
+  ],
+  "n_observations": [
+   0.681,
+   0.514,
+   0.867
+  ],
+  "track_span_frames": [
+   0.544,
+   0.024,
+   0.897
+  ],
+  "max_gap_keyframes": [
+   0.557,
+   0.335,
+   0.957
+  ],
+  "n_points": [
+   0.269,
+   0.115,
+   0.4
+  ],
+  "_best": [
+   0.681,
+   "n_observations"
+  ],
+  "_pass": []
+ },
+ "E2_impure_segment/multi_obs": {
+  "n": 96,
+  "failures": 3,
+  "vote_agreement": [
+   0.452,
+   0.196,
+   0.904
+  ],
+  "n_labels": [
+   0.412,
+   0.2,
+   0.787
+  ],
+  "vote_total": [
+   0.713,
+   0.516,
+   0.926
+  ],
+  "n_observations": [
+   0.754,
+   0.574,
+   0.947
+  ],
+  "track_span_frames": [
+   0.602,
+   0.026,
+   0.984
+  ],
+  "max_gap_keyframes": [
+   0.545,
+   0.313,
+   0.947
+  ],
+  "n_points": [
+   0.297,
+   0.148,
+   0.446
+  ]
+ },
+ "H1": "REFUTED",
+ "H2": "REFUTED",
+ "H3": "PASS"
+}
