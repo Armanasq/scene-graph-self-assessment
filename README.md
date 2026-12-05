@@ -15,6 +15,8 @@ Seven signals are compared, including vote agreement, vote count, observation co
 
 ## Results
 
+![Recorded failure-detection AUROC and 95% bootstrap intervals](results/auroc.svg)
+
 The table is derived from [results/results.json](results/results.json), not from a new scene-graph inference run.
 
 | Endpoint | Failures / objects | Best declared signal | AUROC [95% CI] | Verdict |
@@ -33,9 +35,10 @@ From the repository root, with Python 3.9 or later:
 ```sh
 python verify_results.py
 python -m unittest discover -s tests -v
+python render_results.py --check
 ```
 
-The independent verifier uses only the standard library. It checks the correspondence between object identifiers, subset sizes, failure counts and all 28 saved AUROC point estimates (three-decimal rounding). It does not recompute confidence intervals.
+The independent verifier uses only the standard library. It checks the correspondence between object identifiers, subset sizes, failure counts and all 28 saved AUROC point estimates (three-decimal rounding). It does not recompute confidence intervals. The figure is generated from the saved full-sample results; `python render_results.py` regenerates it, and `--check` detects any mismatch.
 
 To reproduce the original bootstrap analysis, install NumPy in an isolated environment, then run `python analyse.py` from the repository root. That script uses seed 0 and overwrites `results/results.json`; run it in a separate checkout if preserving the recorded output. The original NumPy version was not recorded.
 

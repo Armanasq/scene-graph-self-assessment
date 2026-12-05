@@ -1,0 +1,26 @@
+name: Research result checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verify recorded AUROC values
+        run: python verify_results.py
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
+      - name: Check published figure
+        run: python render_results.py --check
