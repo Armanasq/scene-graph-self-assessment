@@ -52,3 +52,23 @@ To reproduce the original bootstrap analysis, install NumPy in an isolated envir
 | results/results.json | Recorded analysis output |
 
 Upstream model: [LEXI-SG, arXiv:2605.13741](https://arxiv.org/abs/2605.13741). Related evaluations: [robot-state-estimation-studies](https://github.com/Armanasq/robot-state-estimation-studies). Model, dataset and code redistribution terms must be considered separately; no standalone licence is currently supplied.
+
+## Author and maintainer
+
+**Arman Asgharpoor Golroudbari**
+
+[ORCID](https://orcid.org/0000-0001-6271-4533) · [Google Scholar](https://scholar.google.com/citations?user=IlAgF9UAAAAJ) · [Academic website](https://armanasq.github.io/) · [GitHub](https://github.com/Armanasq) · [Academic email](mailto:A.Asgharpoor@ut.ac.ir)
+
+## Citation
+
+Cite this repository for the independent evaluation and released analysis. Cite LEXI-SG and TartanGround separately when using their methods or data. Machine-readable citation metadata: [CITATION.cff](CITATION.cff).
+
+```bibtex
+@misc{asgharpoor2026scenegraph,
+  author = {Asgharpoor Golroudbari, Arman},
+  title = {{Scene-Graph Self-Assessment: Evaluating Inference-Time Signals for Object-Level Failure Detection}},
+  year = {2026},
+  url = {https://github.com/Armanasq/scene-graph-self-assessment},
+  note = {Research repository; specify the revision used}
+}
+```
